@@ -1,0 +1,12 @@
+@baseUrl = http://127.0.0.1:5000
+
+### Register a new user
+
+POST {{baseUrl}}/register
+Content-Type: application/json
+
+{
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "password123"
+}
